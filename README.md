@@ -44,7 +44,9 @@ I enjoy turning ideas into functional solutions, experimenting with new technolo
 ## Connect With Me
 
 - **GitHub:** [@man-svi](https://github.com/man-svi)
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** www.linkedin.com/in/
+manasvi-totewar-aa2815290
+
 - **Email:** [totewarmanasvi53@gmail.com](mailto:totewarmanasvi53@gmail.com)
 
 ---
