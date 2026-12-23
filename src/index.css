@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #F7F8F3;
+    --bg-alt: #EDF2EB;
+    --bg-card: #FFFFFF;
+    --text-primary: #203B32;
+    --text-secondary: #65766C;
+    --accent-primary: #39745A;
+    --accent-secondary: #8BB69A;
+    --accent-soft: #E3EEE5;
+    --border-color: #DCE5DC;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F8F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8D6C9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8BB69A;
+}
+
+/* Keyframes for train puff and steam */
+@keyframes steamPuff {
+  0% {
+    opacity: 0.8;
+    transform: translateY(0) scale(0.6);
+  }
+  50% {
+    opacity: 0.4;
+    transform: translateY(-12px) translateX(-8px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-24px) translateX(-18px) scale(1.5);
+  }
+}
+
+.animate-steam {
+  animation: steamPuff 1.6s ease-out infinite;
+}
+
+/* Wheel rotation animation */
+@keyframes wheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-wheel {
+  transform-origin: center;
+  animation: wheelSpin 1.2s linear infinite;
+}

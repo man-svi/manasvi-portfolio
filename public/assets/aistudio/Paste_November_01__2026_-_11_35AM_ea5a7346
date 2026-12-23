@@ -1,0 +1,1223 @@
+# BUILD MY COMPLETE PERSONAL PORTFOLIO WEBSITE
+
+Create a complete, fully functional, responsive personal portfolio website for **Manasvi Totewar**.
+
+I want a distinctive, premium-quality portfolio that combines a playful train-themed visual experience with a modern AI/software developer identity and an Electronics & VLSI engineering foundation.
+
+I have provided two visual references:
+
+- **Reference Image 1:** Use this as the primary inspiration for the hero section's train concept. I want a railway track with a train moving along a curved track, carrying words that represent my interests and professional capabilities.
+- **Reference Image 2:** Use this as the typography and visual-design inspiration. I like its bold oversized typography, strong visual hierarchy, modern developer aesthetic and clean presentation.
+
+Do not simply recreate either reference. Adapt their visual concepts to my identity, content, colour palette and engineering background.
+
+The final result should feel like a professionally designed portfolio, not a generic developer template.
+
+---
+
+# 1. PERSONAL BRANDING
+
+**Name:** Manasvi Totewar
+
+**Professional title:**
+AI & Software Developer | Electronics & VLSI Engineering
+
+My portfolio should communicate that I work across:
+
+- Artificial Intelligence and Machine Learning
+- Generative AI
+- Software Development
+- Computer Vision
+- Frontend Development
+- UI/UX Design
+- Electronics and VLSI
+- Embedded Systems
+- Digital Design and FPGA
+
+My primary professional positioning should be AI, software and intelligent application development, supported by my electronics and VLSI engineering background.
+
+The overall tone should be professional, creative, confident, technically strong and recruiter-friendly.
+
+# 2. OVERALL DESIGN DIRECTION
+
+Create a bright, fresh, elegant and visually memorable website.
+
+The website should have:
+- A light cream and pale sage-green background.
+- Large, bold, modern typography.
+- Deep forest-green headings.
+- Clean layouts and generous whitespace.
+- Smooth animations.
+- Rounded but professional UI elements.
+- Subtle shadows and borders.
+- Interesting interactive elements.
+- A playful train-themed hero section.
+
+The website must NOT look like:
+- A dark cyberpunk portfolio.
+- A gaming website.
+- A generic AI-generated developer template.
+- A college resume website.
+- A website filled with unnecessary gradients.
+- A black-background portfolio.
+
+## Colour palette
+
+Use these colours consistently:
+
+- Main background: #F7F8F3
+- Alternate section background: #EDF2EB
+- Card background: #FFFFFF
+- Primary text: #203B32
+- Secondary text: #65766C
+- Primary accent: #39745A
+- Secondary accent: #8BB69A
+- Soft accent background: #E3EEE5
+- Border colour: #DCE5DC
+
+Use forest green for important headings and CTAs, sage green for secondary accents and cream for the overall background.
+
+The design should feel refreshing, sophisticated and cohesive.
+
+# 3. TYPOGRAPHY
+
+Use the second reference image as the main typography inspiration.
+
+I want:
+- Large, bold, oversized headings.
+- Strong, modern sans-serif typography.
+- Thick font weights for the hero heading.
+- Clean and readable body text.
+- Excellent contrast between headings and descriptions.
+- Clear typographic hierarchy.
+
+Suggested fonts:
+- Main headings: Space Grotesk, Plus Jakarta Sans or a similar bold geometric sans-serif.
+- Body: Inter or Manrope.
+
+The hero name should be especially large and visually dominant.
+
+Avoid thin, overly decorative fonts for major headings.
+
+Use italic serif typography only occasionally for small editorial accents, if it complements the design.
+
+# 4. NAVIGATION BAR
+
+Create a clean, modern navigation bar.
+
+Left side:
+**MANASVI**
+
+Right side:
+- Home
+- About
+- Technologies
+- Projects
+- Hackathons
+- Leadership
+- Academic
+- Contact
+
+Requirements:
+- Sticky navigation.
+- Rounded pill-shaped navigation container.
+- Light background with subtle border.
+- Smooth scrolling.
+- Active section indicator.
+- Subtle hover animations.
+- Responsive mobile navigation menu.
+
+Keep the navbar compact and elegant.
+
+# 5. HERO SECTION — MOST IMPORTANT
+
+This section should be the visual highlight of the entire portfolio.
+
+Create a split-screen hero layout inspired by my references.
+
+## Desktop layout
+
+Left side:
+- Main introduction.
+- Professional title.
+- Description.
+- Action buttons.
+- Social links.
+
+Right side:
+- My supplied technical system-simulation graphic.
+
+## Hero content
+
+Small introductory text:
+
+HELLO, I'M
+
+Main heading:
+
+**Hi, I'm Manasvi.**
+
+Professional title:
+
+**AI & Software Developer**
+
+**Electronics & VLSI Engineering**
+
+Description:
+
+"I enjoy building intelligent applications and exploring the intersection of artificial intelligence, software development and electronics.
+
+I turn ideas into practical digital experiences through technology, creativity and engineering."
+
+Buttons:
+
+1. Hire Me
+2. View Projects
+3. Download Resume
+
+Social icons:
+- GitHub
+- LinkedIn
+- Email
+
+Use attractive circular social buttons with subtle hover effects.
+
+## Hero technical image
+
+Use my supplied AI/VLSI system-simulation graphic.
+
+Image location:
+
+`public/images/hero-simulation.png`
+
+The graphic contains a dark green technical interface with interconnected nodes and labels such as RTL, DSP, CNN, FPGA, LLM and VLSI.
+
+Requirements:
+- Display the supplied graphic on the right side.
+- Preserve the original aspect ratio.
+- Use object-fit: contain.
+- Do not crop important labels.
+- Place it inside a rounded container.
+- Add a subtle green border and shadow.
+- Add a gentle entrance animation.
+- Maintain strong contrast against the light background.
+
+Do not replace it with a random portrait, stock photograph or unrelated AI illustration.
+
+If the image is unavailable, retain a placeholder using the exact image path rather than substituting an unrelated image.
+
+# 6. TRAIN-THEMED MOVING HERO ANIMATION
+
+This is the most important visual feature.
+
+Use my FIRST reference image as the primary inspiration for this section.
+
+I want a beautiful railway track running horizontally across the bottom portion of the hero section.
+
+A small modern, playful train should continuously travel along the track.
+
+The train should carry individual carriages or blocks containing professional words.
+
+Use these words:
+
+- RESEARCH
+- DEVELOP
+- INNOVATE
+- DESIGN
+- BUILD
+- EXPERIMENT
+- ENGINEER
+- CREATE
+
+## Train animation requirements
+
+1. Build a visually attractive curved railway track with a roller-coaster-like appearance.
+2. The track should have visible green structural supports and railway details.
+3. A train should travel continuously along the curved railway track.
+4. Each carriage should carry one of the professional words.
+5. The carriages should move together as one connected train.
+6. The train should follow the curved track smoothly.
+7. Add subtle motion blur or movement trails to communicate motion.
+8. Add small wheels and connecting elements if appropriate.
+9. Use forest-green, sage-green and cream colours for the train.
+10. Make the animation smooth, playful and premium-looking.
+
+The train should actually move along the track. Do not create a static illustration.
+
+The movement should be continuous and seamless, with no sudden jumps or flickering.
+
+The train should remain visually integrated with the hero section rather than covering the main introduction or navigation.
+
+## Text beside the track
+
+On the left side of the railway section, display:
+
+**I LOVE TO**
+
+This should be static text.
+
+IMPORTANT:
+- Do NOT use the previous vertical rolling-text animation.
+- Do NOT rotate words vertically.
+- Do NOT use a conventional text carousel.
+- Do NOT create a separate animated word-changing section.
+
+The words should appear on the actual moving train carriages.
+
+On the right side of the railway section, include a separate:
+
+**Hire Me →**
+
+button.
+
+Clicking it must smoothly scroll to the Contact section.
+
+## Visual styling
+
+- Cream and pale sage background.
+- Forest-green railway structure.
+- Alternating dark-green and light-green carriages.
+- Bold, readable typography on each carriage.
+- Rounded carriage blocks.
+- Subtle shadows.
+- Smooth continuous train movement.
+
+The train should be the memorable visual signature of my portfolio.
+
+## Animation implementation
+
+Use CSS keyframes, SVG motion paths, Framer Motion or another appropriate lightweight technique.
+
+Prefer SVG paths or a carefully implemented animation so that the train follows the curved railway accurately.
+
+Respect prefers-reduced-motion.
+
+On mobile, simplify the railway layout and animation without breaking the design or creating horizontal overflow.
+
+# 7. ABOUT ME
+
+Section heading:
+
+**ABOUT ME**
+
+Subheading:
+
+"Engineering foundations. Intelligent solutions. Continuous exploration."
+
+Content:
+
+"I am an Electronics and VLSI engineering student with a strong interest in artificial intelligence, software development and emerging technologies.
+
+My experience spans machine learning, computer vision, Generative AI, frontend development and embedded systems. I enjoy exploring how technology works, experimenting with different tools and transforming ideas into functional solutions.
+
+My electronics background gives me an additional perspective on computing and hardware systems, while my software and AI projects allow me to explore intelligent, user-focused applications.
+
+I believe in continuous learning, practical experimentation and building technology that solves meaningful problems."
+
+Design:
+- Clean editorial layout.
+- Strong heading.
+- Spacious typography.
+- Subtle visual accents.
+- No unnecessary cards.
+- Keep the section professional and easy to read.
+
+# 8. TECHNOLOGIES & TOOLS
+
+This section must immediately follow About Me.
+
+Section heading:
+
+**TECHNOLOGIES & TOOLS**
+
+Create a visually organised technology and skill showcase.
+
+I want compact individual rectangular technology tiles.
+
+Each tile should contain:
+- Recognisable technology icon.
+- Technology or skill name.
+- Consistent spacing.
+- Light background.
+- Subtle border.
+- Small hover animation.
+
+Desktop: four columns.
+
+Tablet: three columns.
+
+Mobile: two columns.
+
+Do not use percentage-based skill bars, progress circles or large expandable cards.
+
+Organise skills into these categories:
+
+## A. Software Development
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Responsive Web Design
+- Component-Based Development
+- UI Implementation
+
+Backend:
+- Python
+- FastAPI
+- MongoDB
+- REST API Development
+- Backend Integration
+- API Testing and Integration
+
+Programming:
+- C
+- C++
+- Python
+- JavaScript
+
+## B. Artificial Intelligence & Machine Learning
+
+- Machine Learning
+- Deep Learning
+- Supervised Learning
+- Unsupervised Learning
+- Classification
+- Regression
+- Model Training
+- Model Evaluation
+- Scikit-learn
+- XGBoost
+- TensorFlow
+- PyTorch
+- NumPy
+- Pandas
+
+## C. Computer Vision & Image Processing
+
+- Computer Vision
+- Digital Image Processing
+- Image Enhancement
+- Image Filtering
+- Feature Extraction
+- Image Registration
+- Image Alignment
+- Object Detection
+- Image Segmentation
+- OpenCV
+- Matplotlib
+
+## D. Generative AI & NLP
+
+- Generative AI
+- Large Language Models
+- Prompt Engineering
+- Natural Language Processing
+- Retrieval-Augmented Generation (RAG)
+- Text Embeddings
+- Vector Databases
+- AI Agents
+- LLM API Integration
+
+## E. UI/UX & Product Design
+
+- UI Design
+- UX Design
+- Figma
+- Wireframing
+- Prototyping
+- User-Centred Design
+- Visual Design
+- Interaction Design
+- Design Systems
+
+## F. Hardware, Electronics & VLSI
+
+- Digital Electronics
+- VLSI Fundamentals
+- Verilog
+- SystemVerilog
+- RTL Design
+- CMOS Fundamentals
+- FPGA Design
+- Embedded C
+- STM32
+- Renesas RL78/G23
+- LPC2148
+- UART
+- I2C
+- SPI
+
+## G. Tools & Platforms
+
+- Visual Studio Code
+- Google Colab
+- Streamlit
+- Vivado
+- KiCad
+- LTspice
+- MATLAB
+- Keil
+- Renesas e² studio
+- Git
+- GitHub
+- Jupyter Notebook
+
+Use suitable icons wherever available.
+
+Keep the section visually compact and organised.
+
+Do not invent skill proficiency percentages.
+
+# 9. PROJECTS
+
+This section must follow Technologies & Tools.
+
+Section heading:
+
+**SELECTED WORK**
+
+Subtitle:
+
+"A collection of projects exploring software, artificial intelligence, computer vision, product design and electronics."
+
+IMPORTANT PROJECT SECTION REQUIREMENTS:
+
+- Display all 10 projects by default.
+- Do not create category filters.
+- Do not create AI, Software, UI/UX or Hardware filter tabs.
+- Do not create dropdown filtering menus.
+- Do not hide projects by default.
+- Include exactly ONE compact button above the project grid:
+
+**All Projects (10)**
+
+This button should simply show all ten projects. There should be no additional filter logic.
+
+## Project card design
+
+Each project card should contain:
+- Project number.
+- Project title.
+- Category.
+- Short description.
+- Technology labels.
+- View Details interaction.
+
+Use:
+- White card background.
+- Subtle green borders.
+- Consistent card dimensions.
+- Rounded corners.
+- Soft hover elevation.
+- Clean typography.
+- Professional spacing.
+
+Use a modal, expandable panel or dedicated detail view for View Details.
+
+Do not include individual GitHub repository links.
+
+## PROJECT 01
+
+**Drift-Sense — AI-Powered Navigation Error Recovery for Wafer Inspection Tools**
+
+Category:
+AI / Computer Vision / Semiconductor Engineering
+
+Description:
+
+"An AI-assisted image-processing prototype designed to identify and correct navigation errors in semiconductor wafer inspection through reference-based FinFET SEM image matching and geometric correction."
+
+Features:
+- Reference-based image matching.
+- FinFET SEM image processing.
+- Image registration and alignment.
+- Geometric correction.
+- Patch-based matching.
+- Interactive dashboard.
+- Navigation error recovery workflow.
+
+Technology stack:
+Python, OpenCV, NumPy, Pandas, Streamlit, Plotly.
+
+Mention that this is a prototype based on synthetic image data. Do not claim industrial deployment.
+
+## PROJECT 02
+
+**ExoSense AI — AI-Powered Exoplanet Detection & Astronomical Signal Analysis**
+
+Category:
+AI / Machine Learning / Signal Processing
+
+Description:
+
+"An AI-based project exploring the detection of potential exoplanet transit signals from noisy astronomical light curves. The project combines machine learning, digital signal processing and electronics-inspired noise analysis to distinguish potential transit patterns from false positives."
+
+Features:
+- Astronomical light curve preprocessing.
+- Noise characterisation and denoising.
+- BLS periodic transit detection.
+- AI-based signal classification.
+- Transit depth estimation.
+- Orbital period analysis.
+- Transit duration.
+- Signal-to-noise ratio analysis.
+- Explainable AI.
+- Electronics-inspired noise modelling.
+- Exploration of FPGA-compatible processing architecture.
+
+Technology stack:
+Python, NumPy, Pandas, SciPy, Astropy, Lightkurve, Scikit-learn, XGBoost, PyTorch/TensorFlow, Plotly, Streamlit, Verilog for architecture exploration.
+
+Status:
+Under development.
+
+Do not claim validated exoplanet discoveries or completed features that are still planned.
+
+## PROJECT 03
+
+**FPGA-Link — AI-Assisted FPGA–PC Communication Fault Diagnosis**
+
+Category:
+Machine Learning / Software / Digital Systems
+
+Description:
+
+"A machine-learning-based system designed to diagnose communication faults between an FPGA and a PC using communication parameters and simulated fault scenarios."
+
+Fault categories:
+- Normal communication.
+- Packet loss.
+- Bit error / noise.
+- High latency.
+- Baud rate mismatch.
+- Clock mismatch.
+
+Features:
+- Synthetic communication dataset.
+- Machine learning classification.
+- Communication parameter analysis.
+- Fault prediction.
+- Streamlit dashboard.
+- Result visualisation.
+- Simulation-mode testing.
+
+Technology stack:
+Python, Scikit-learn, Random Forest, Streamlit, Pandas, NumPy.
+
+Important:
+This project currently uses synthetic data in simulation mode. Do not claim live FPGA hardware communication or real-time UART deployment.
+
+## PROJECT 04
+
+**Semiconductor Wafer Defect Classification Using CNN**
+
+Category:
+Deep Learning / Computer Vision / Semiconductor Manufacturing
+
+Description:
+
+"A convolutional neural network-based machine learning project designed to classify semiconductor wafer defect patterns using wafer-map images."
+
+Dataset:
+A processed subset of the WM-811K dataset containing 2,000 samples.
+
+Defect classes:
+- Center
+- Edge-Loc
+- Edge-Ring
+- Scratch
+
+Features:
+- Wafer-map preprocessing.
+- Image resizing to 32 × 32.
+- Normalisation.
+- CNN model development.
+- Four-class defect classification.
+- Model evaluation.
+- Confusion matrix visualisation.
+
+Technology stack:
+Python, TensorFlow, Keras, NumPy, Pandas, Scikit-learn, Matplotlib, Google Colab.
+
+Reported test accuracy:
+78% on the implemented experiment.
+
+Future scope:
+More defect classes, data augmentation, model tuning, lot-based evaluation and prediction interface.
+
+## PROJECT 05
+
+**ICON 26.0 — Interactive Technology Event Website**
+
+Category:
+Frontend Development / Web Design
+
+Description:
+
+"An interactive and responsive website developed for a technical college event, providing structured event information, an engaging interface and smooth navigation."
+
+Features:
+- Event information.
+- Interactive interface.
+- Event discovery.
+- Structured content.
+- Responsive design.
+- Smooth navigation.
+
+Technology stack:
+React, JavaScript, HTML5, CSS3, Vite.
+
+Event information:
+9 events, 06/07/08 August 2026.
+
+Do not invent visitor counts or website statistics.
+
+## PROJECT 06
+
+**Lore — Frontend Development & UI/UX Design Project**
+
+Category:
+Frontend Development / UI/UX
+
+Description:
+
+"A digital product and interface design project focused on visual consistency, intuitive interface structure and engaging user experiences."
+
+Focus areas:
+- UI design.
+- Visual hierarchy.
+- Layout and typography.
+- Interaction design.
+- Frontend presentation.
+- User experience.
+
+Do not invent technologies or features that have not been established.
+
+## PROJECT 07
+
+**Local Restaurant Website Redesign**
+
+Category:
+UI/UX / Web Design
+
+Description:
+
+"A website redesign concept focused on presenting a restaurant's identity, menu and essential information through a clean, responsive and user-friendly interface."
+
+Focus areas:
+- Visual identity.
+- Layout design.
+- Menu presentation.
+- Information architecture.
+- User experience.
+- Responsive design.
+
+Do not claim that this is a completed production website.
+
+## PROJECT 08
+
+**Personal Finance & Budgeting Dashboard**
+
+Category:
+UI/UX / Dashboard Design
+
+Description:
+
+"A dashboard design concept for presenting income, expenses, budgets and financial insights through an organised and user-friendly interface."
+
+Focus areas:
+- Dashboard layout.
+- Data visualisation.
+- Income and expense presentation.
+- Budget tracking interface.
+- Information hierarchy.
+- User-friendly presentation.
+
+Do not invent technologies or claim backend functionality.
+
+## PROJECT 09
+
+**PWM Generator — Digital Pulse Width Modulation Using Verilog**
+
+Category:
+Digital Design / RTL / VLSI
+
+Description:
+
+"A digital design project implementing pulse width modulation using Verilog HDL, exploring counter-based logic and duty-cycle control."
+
+Features:
+- Verilog-based PWM generation.
+- Duty-cycle control.
+- Counter-based logic.
+- RTL design.
+- Simulation and verification.
+
+Technology stack:
+Verilog HDL, RTL Design, FPGA Tools.
+
+## PROJECT 10
+
+**Embedded Systems Projects — Microcontroller-Based Hardware Applications**
+
+Category:
+Embedded Systems / Electronics
+
+Description:
+
+"A collection of microcontroller-based applications involving embedded programming, sensor interfacing and peripheral control."
+
+Include these projects:
+
+1. Automatic Night Light Detection Sensor:
+   LDR, transistor, LED and basic PCB implementation.
+
+2. Renesas Microcontroller Applications:
+   LED blinking, traffic light, seven-segment display and sensor interfacing.
+
+3. LPC2148 Interfacing:
+   Microcontroller peripheral interfacing and embedded programming.
+
+Technology stack:
+Embedded C, STM32, Renesas RL78/G23, LPC2148, sensors and microcontroller tools.
+
+# 10. HACKATHONS & ACHIEVEMENTS
+
+This section must follow Projects.
+
+Section eyebrow:
+
+HACKATHONS & ACHIEVEMENTS
+
+Main heading:
+
+**Competitive Engineering & Hackathons**
+
+Use an elegant achievement-card layout inspired by the provided design direction.
+
+Each card should have:
+- Organisation name at the top.
+- Achievement badge at the top-right.
+- Bold title.
+- Short description.
+- Divider.
+- Category label at the bottom.
+
+Use white and pale sage backgrounds, subtle green borders and rounded corners.
+
+Use three columns on desktop, two on tablet and one on mobile.
+
+Include exactly these four achievements.
+
+## Achievement 01
+
+Organisation: IIT Guwahati
+
+Title: D-Frame Visual Identity Hackathon
+
+Badge: 2nd Runner-Up
+
+Description:
+
+"Designed the visual identity and UX architecture for an emergency healthcare application, focusing on communication flow, visual presentation and user experience."
+
+Category:
+Design & UX Hackathon
+
+## Achievement 02
+
+Organisation: Smart India Hackathon 2025
+
+Title: Smart India Hackathon
+
+Badge: Finalist
+
+Description:
+
+"Participated in a national-level innovation challenge focused on eDNA taxonomy and biodiversity, contributing to UI/UX design and frontend development to translate a technical concept into an accessible digital experience."
+
+Category:
+National-Level Innovation Hackathon
+
+## Achievement 03
+
+Organisation: SEMICON India
+
+Title: SEMICON India Hackathon
+
+Badge: Participant
+
+Description:
+
+"Participated in a technical hackathon focused on semiconductor technology and engineering innovation."
+
+Category:
+Semiconductor & Hardware
+
+## Achievement 04
+
+Organisation: Tata Technologies
+
+Title: Tata InnoVent '27
+
+Badge: Participant
+
+Description:
+
+"Participated in an innovation initiative exploring engineering concepts and technology-driven problem solving."
+
+Category:
+Engineering Innovation
+
+Do not invent rankings, awards or achievements.
+
+# 11. LEADERSHIP & EXPERIENCE
+
+This section must follow Hackathons & Achievements.
+
+Section heading:
+
+**LEADERSHIP & EXPERIENCE**
+
+Use a clean timeline or minimal professional blocks.
+
+Include:
+
+## CODSOFT
+
+Role: UI/UX Design Intern
+
+Description:
+
+"Worked on UI/UX design concepts, user-focused interface design, visual communication and design principles."
+
+## ICON 26.0
+
+Role: Organizing Committee
+
+Description:
+
+"Contributed to event organisation, coordination, execution and digital presence."
+
+## EESA
+
+Role: Student Association
+
+Description:
+
+"Participated in student community activities, technical engagement and collaborative initiatives."
+
+Do not invent dates or responsibilities.
+
+# 12. ACADEMIC FOUNDATION
+
+Use the heading:
+
+**ACADEMIC FOUNDATION**
+
+Include:
+
+Degree:
+Bachelor of Technology — Electronics Engineering (VLSI)
+
+Institution:
+Yeshwantrao Chavan College of Engineering
+
+Duration:
+2023–Present
+
+Design this section elegantly and minimally.
+
+IMPORTANT:
+Do not display CGPA, SGPA, semester, marks or unnecessary academic statistics.
+
+# 13. CONTACT SECTION
+
+Section heading:
+
+**LET'S CONNECT**
+
+Description:
+
+"Interested in technology, AI, software development or engineering opportunities? Let's start a conversation."
+
+Include three contact options:
+
+- GitHub
+- LinkedIn
+- Email
+
+Use these placeholders until I add my real details:
+
+GITHUB_URL = [ADD GITHUB PROFILE URL]
+
+LINKEDIN_URL = [ADD LINKEDIN PROFILE URL]
+
+EMAIL_ADDRESS = [ADD EMAIL ADDRESS]
+
+Do not invent URLs or email addresses.
+
+Make the contact links functional once I replace the placeholders.
+
+Include a clear Hire Me / Get In Touch CTA.
+
+The Hire Me buttons in both the hero and train section must smoothly scroll to this Contact section.
+
+# 14. RESUME DOWNLOAD
+
+I will manually add my resume PDF through VS Code.
+
+File location:
+
+`public/resume.pdf`
+
+Create functional Download Resume buttons in:
+- Hero section.
+- Contact section.
+
+Use the URL:
+
+`/resume.pdf`
+
+Download filename:
+
+`Manasvi_Totewar_Resume.pdf`
+
+Use the standard HTML download attribute.
+
+Do not generate a fake resume, external Google Drive link or backend download system.
+
+Ensure this works after deployment on Vercel.
+
+# 15. CUSTOM CURSOR
+
+Create a subtle custom cursor for desktop devices.
+
+Design:
+- Small central circle.
+- Larger trailing circle.
+- Muted forest-green accent.
+- Smooth movement.
+- Expand effect over buttons.
+- Display VIEW when hovering over project cards.
+- Subtle magnetic effect around primary buttons.
+
+Requirements:
+- Disable on touch devices.
+- Do not block clicks or text selection.
+- Maintain keyboard accessibility.
+- Respect reduced-motion settings.
+- Keep it lightweight.
+
+# 16. ANIMATIONS AND INTERACTIONS
+
+Use subtle, polished animations throughout the website.
+
+Include:
+- Hero headline entrance.
+- Hero simulation image entrance.
+- Continuous train movement along the railway.
+- Smooth scrolling.
+- Active navigation underline.
+- CTA hover animations.
+- Technology tile hover effects.
+- Project card elevation.
+- Project detail modal or expansion.
+- Achievement card hover.
+- Leadership timeline reveal.
+- Contact link underline animation.
+
+The train animation should be the primary visual animation.
+
+Do not add the old vertical rolling-text animation anywhere.
+
+Avoid excessive movement, distracting transitions and unnecessary animation.
+
+# 17. FOOTER
+
+Include:
+
+**MANASVI TOTEWAR**
+
+AI & Software Developer | Electronics & VLSI Engineering
+
+"Building intelligent solutions through AI, software and engineering."
+
+Include:
+- GitHub.
+- LinkedIn.
+- Email.
+- Back to Top.
+
+Copyright:
+
+© 2026 Manasvi Totewar. All rights reserved.
+
+# 18. TECHNICAL IMPLEMENTATION
+
+Build the website using:
+
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- Framer Motion or Motion.
+- Lucide React icons.
+
+Use reusable components such as:
+
+- Navbar
+- Hero
+- HeroSimulation
+- TrainAnimation
+- RailwayTrack
+- TrainCarriage
+- About
+- Skills
+- SkillTile
+- Projects
+- ProjectCard
+- ProjectDetails
+- Hackathons
+- AchievementCard
+- Leadership
+- AcademicFoundation
+- Contact
+- Footer
+- CustomCursor
+
+Keep project data separate from the component structure.
+
+Keep social links and contact information in a separate configuration file.
+
+Ensure:
+- All navigation links work.
+- All ten projects appear by default.
+- Only one All Projects (10) button exists.
+- No category filters exist.
+- Project detail interactions work.
+- Train animation runs smoothly.
+- Hire Me buttons scroll to Contact.
+- Resume downloads correctly.
+- Hero image loads from the specified path.
+- No broken images.
+- No horizontal overflow.
+- No console errors.
+- No unnecessary placeholder content.
+
+# 19. RESPONSIVE DESIGN
+
+The website must be fully responsive.
+
+## Desktop
+- Split-screen hero.
+- Large bold typography.
+- Technical image on the right.
+- Train animation across the bottom of the hero.
+- Four-column technology grid.
+- Balanced project cards.
+- Three-column achievement cards.
+
+## Tablet
+- Adjust hero proportions.
+- Three-column technology grid.
+- Two-column achievement cards.
+- Scale the train and track appropriately.
+
+## Mobile
+- Stack hero introduction first and technical image underneath.
+- Stack CTA buttons appropriately.
+- Responsive navigation menu.
+- Two-column technology tiles.
+- One-column project cards.
+- One-column achievement cards.
+- Simplify the railway and train animation.
+- Prevent horizontal scrolling.
+- Disable the custom cursor.
+- Ensure all text remains readable.
+
+# 20. PROJECT STRUCTURE
+
+Use a clean project structure similar to:
+
+my-portfolio/
+│
+├── public/
+│   ├── resume.pdf
+│   └── images/
+│       └── hero-simulation.png
+│
+├── src/
+│   ├── components/
+│   ├── sections/
+│   ├── data/
+│   ├── assets/
+│   ├── styles/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── package.json
+└── index.html
+
+I will manually place:
+- My technical simulation image at `public/images/hero-simulation.png`
+- My resume at `public/resume.pdf`
+
+Do not assume these files already exist.
+
+# 21. FINAL DESIGN AND QUALITY REQUIREMENTS
+
+The final website must follow this exact section order:
+
+1. HOME
+2. ABOUT ME
+3. TECHNOLOGIES & TOOLS
+4. PROJECTS
+5. HACKATHONS & ACHIEVEMENTS
+6. LEADERSHIP & EXPERIENCE
+7. ACADEMIC FOUNDATION
+8. CONTACT
+9. FOOTER
+
+Do not omit or reorder any section.
+
+Do not remove important project details.
+
+Do not fabricate personal information, technologies, achievements, results or work experience.
+
+Do not add unnecessary sections.
+
+Do not add project repository links.
+
+Do not add category filters.
+
+Do not add the old vertical rolling-text animation.
+
+The train must actually move along the railway track and carry the professional words in its carriages.
+
+The typography must be bold, modern and visually striking, inspired by the second reference image.
+
+The hero should be the most visually memorable part of the portfolio.
+
+## FINAL CREATIVE DIRECTION
+
+Imagine a premium personal portfolio with:
+
+- A fresh cream and sage-green visual identity.
+- Large, bold developer-style typography.
+- A clean split-screen technical hero.
+- A dark green AI/VLSI simulation graphic.
+- A beautiful curved railway track.
+- A continuously moving train carrying words such as RESEARCH, DEVELOP, INNOVATE, DESIGN and BUILD.
+- Clean technology tiles.
+- Professional project cards.
+- Elegant hackathon achievement cards.
+- Smooth interactions and subtle animations.
+
+The website should feel creative and playful without losing its professional engineering identity.
+
+**The train-themed hero is the signature feature. The rest of the website should remain clean, modern, elegant and recruiter-friendly.**
+
+Build the complete working website, not just a static visual mockup or screenshot.
